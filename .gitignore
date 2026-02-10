@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+.env
+
+# Data and generated outputs
+outputs/
+OEDI/
+data/
+
+# OS junk
+.DS_Store
